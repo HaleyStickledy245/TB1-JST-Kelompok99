@@ -5,8 +5,8 @@ by yours truly (no AI)
 Here are the descriptions of the files stored in this repository:
 
 - **TB1_Kelompok99.ipynb**: The notebook of this assignment.<br>("kelompok" is Indonesian for "group" and "TB" is abbreviation of "tugas besar" ("important assignment"))
-- ~~**TB1_Kelompok99.pdf**: Just the notebook in PDF form. This was supposed to be the report of the notebook, but due to time constraints the report is made in the notebook itself.~~ It seems like I can't convert the notebook to PDF right now.
-- **dataset.csv**: The file ``colornames.txt`` retrieved from the archive provided in [this page](https://colornames.org/download/). This particular one was taken from 11 October 2026.
+- **TB1_Kelompok99.pdf**: Just the notebook in PDF form. This was supposed to be the report of the notebook, but due to time constraints the report is made in the notebook itself.
+- **dataset.zip**: The archive provided in [this page](https://colornames.org/download/). This particular one was taken from 11 October 2026. The assignment asks for dataset.csv, but the uncompressed file is too large to be put on GitHub.
 - **README.md**: The file you're currently reading right now.
 - **requirements.txt**: A list of external modules used in the notebook, in pip's [requirements.txt format](https://pip.pypa.io/en/latest/reference/requirements-file-format/#requirements-file-format).
 
